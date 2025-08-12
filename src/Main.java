@@ -9,7 +9,7 @@ public class Main {
                 contador++;
             }
         }
-        return contador; // serve para devolver,pesquisei no chat, oque eu entendi que return serve para retornar um valor de dentro do método.
+        return contador; // serve para devolver,pesquisei no chat, oque eu entendi que return serve para retornar um valor de dentro do metodo.
     }
 
     public static void main(String[] args) {
