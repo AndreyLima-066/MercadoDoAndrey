@@ -17,7 +17,7 @@ public class Main {
 
         String[] frutas = new String[3];
         int[] estoques = new int[3];
-        System.out.println("Bem vindo ao mercado do jaozinho");
+        System.out.println("Bem vindo ao mercado do jaozinho ");
         // bom esse aqui é entrada de dados do nosso mercado do joooaoooo
         for (int i = 0; i < 3; i++) {
             System.out.print("Digite o nome da fruta que deseja " + (i + 1) + ": ");
