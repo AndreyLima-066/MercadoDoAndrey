@@ -23,7 +23,7 @@ public class Main {
             System.out.print("Digite o nome da fruta que deseja  " + (i + 1) + ": ");
             frutas[i] = scanner.nextLine();
 //aqui serve para quantidade de fruntas no estoque
-            System.out.print("Digite a quantidade em estoque de " + frutas[i] + ": ");
+            System.out.print("Digite a quantidade em estoque  de " + frutas[i] + ": ");
             estoques[i] = scanner.nextInt();
             scanner.nextLine(); // serve para limpar
         }
