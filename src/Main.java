@@ -2,14 +2,14 @@ import java.util.Scanner;
 
 public class Main {
 
-    public static int estoquedojao(int[] quantidades) {
+    public static int MercadoDoAndrey(int[] quantidades) {
         int contador = 0;
         for (int quantidade : quantidades) {
             if (quantidade < 10) {
                 contador++;
             }
         }
-        return contador; // serve para devolver,pesquisei no chat, oque eu entendi que return serve para retornar um valor de dentro do metodo.
+        return contador; 
     }
 
     public static void main(String[] args) {
@@ -17,17 +17,17 @@ public class Main {
 
         String[] frutas = new String[3];
         int[] estoques = new int[3];
-        System.out.println("Bem vindo ao mercado do  jaozinho ");
-        // bom esse aqui é entrada de dados do nosso mercado do joooaoooo
+        System.out.println("Bem vindo ao mercado do  Andrey ");
+        // bom esse aqui é entrada de dados do nosso mercado do Andrey
         for (int i = 0; i < 3; i++) {
             System.out.print("Digite o nome da fruta que deseja " + (i + 1) + ": ");
             frutas[i] = scanner.nextLine();
-//aqui serve para quantidade de fruntas no estoque
+//aqui serve para quantidade de frutas no estoque
             System.out.print("Digite a quantidade em estoque  de " + frutas[i] + ": ");
             estoques[i] = scanner.nextInt();
             scanner.nextLine(); // serve para limpar
         }
-// frunta em estoque do mercado do senhor jaoooozinhoo
+// fruta em estoque do mercado do senhor Andrey
         System.out.println("\nFrutas com estoque baixo:");
 
         for (int i = 0; i < 3; i++) {
@@ -37,7 +37,7 @@ public class Main {
         }
 
         // serve para contarrrrrrrrr
-        int totalBaixo = estoquedojao(estoques);
+        int totalBaixo = MercadoDoAndrey(estoques);
         System.out.println("\nTotal de frutas com estoque baixo: " + totalBaixo);
 
         scanner.close();
